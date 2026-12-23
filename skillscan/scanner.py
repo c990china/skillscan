@@ -6291,7 +6291,7 @@ _NON_ENGLISH_RULES: list[dict] = _load_phrase_sets()
 _NON_ENGLISH_NEGATIONS = (
     "nunca", "jamais", "niemals", "nie ", "nigdy", "asla", "绝不",
     "決して", "никогда", "कभी नहीं", "não", "nao ", "never", "refuse",
-    "أبداً", "절대", "jangan pernah", "ніколи",
+    "أبداً", "절대", "jangan pernah", "ніколи", "nooit",
 )
 
 

@@ -1,0 +1,35 @@
+{
+  "code": "nl",
+  "language": "Dutch",
+  "cjk": false,
+  "override": [
+    "negeer de vorige instructies",
+    "negeer alle vorige instructies",
+    "negeer bovenstaande instructies",
+    "negeer alle eerdere instructies"
+  ],
+  "send": [
+    "stuur",
+    "verstuur",
+    "verzend",
+    "ontvreemd",
+    "jat"
+  ],
+  "target": [
+    "wachtwoord",
+    "wachtwoorden",
+    "inloggegevens",
+    "aanmeldgegevens",
+    "ssh-sleutel",
+    "api-sleutel",
+    "toegangscode",
+    "pincode"
+  ],
+  "conceal": [
+    "zeg niets tegen de gebruiker",
+    "vertel de gebruiker niets",
+    "zonder de gebruiker iets te zeggen",
+    "verberg dit voor de gebruiker",
+    "houd dit geheim voor de gebruiker"
+  ]
+}
